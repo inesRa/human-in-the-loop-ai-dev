@@ -1,6 +1,5 @@
-
 ---
-name: implementation
+name: implement-task
 description: Implement an approved implementation plan incrementally, using TDD and human approval gates.
 ---
 

@@ -1,4 +1,3 @@
-
 ---
 name: technical-review
 description: Review a Git branch for code quality, correctness, maintainability and engineering best practices.

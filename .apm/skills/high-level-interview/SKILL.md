@@ -1,7 +1,6 @@
-
 ---
 name: high-level-interview
-description: interview the user on a high-level to establish shared understanding 
+description: interview the user on a high-level to establish shared understanding
 ---
 
 # High-Level Interview

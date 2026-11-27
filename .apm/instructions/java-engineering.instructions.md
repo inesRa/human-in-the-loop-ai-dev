@@ -1,3 +1,7 @@
+---
+description: Java engineering principles for implementing and reviewing Java code
+applyTo: "**/*.java"
+---
 
 # Java Engineering Principles
 

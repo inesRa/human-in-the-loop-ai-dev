@@ -1,0 +1,8 @@
+name: human-in-the-loop-ai-dev
+version: 1.0.0
+description: Human-in-the-loop AI development workflow - interview, plan, implement (TDD), review
+author: inesRa
+license: MIT
+targets: [copilot, claude]
+type: hybrid
+includes: auto

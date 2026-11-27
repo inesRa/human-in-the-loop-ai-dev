@@ -1,7 +1,6 @@
-
 ---
-name: make plan 
-description: Break down the implementation into atmic tasks
+name: break-down-plan
+description: Break down the implementation into atomic tasks
 ---
 
 # Planning

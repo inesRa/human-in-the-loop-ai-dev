@@ -1,4 +1,3 @@
-
 ---
 name: specification-review
 description: Review a Git branch against confirmed requirements and acceptance criteria to identify missing or incorrect behavior.

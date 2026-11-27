@@ -1,4 +1,3 @@
-
 ---
 name: focused-interview
 description: interview user about one specific responsibility or functional area to establish shared understanding
